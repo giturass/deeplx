@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "account_id": "07c56e0dc4b3b1597495aa78fe7ebbf8",
+  "account_id": "0b4e341b2882e9e843ae13f2b2b9a632",
   "analytics_engine_datasets": [
     {
       "binding": "ANALYTICS"
